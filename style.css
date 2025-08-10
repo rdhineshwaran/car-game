@@ -1,0 +1,62 @@
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+.game-container{
+    width: 30%;
+    height: 100vh;
+    background: #797979;
+    border-left: 10px solid #000;
+    border-right: 10px solid #000;
+}
+.road-lines{
+    display: flex;
+    justify-content: space-evenly;
+    height: 100vh;
+}
+.line {
+    width: 5px;
+    background-image: repeating-linear-gradient(
+        to bottom,
+        white 0,
+        white 30px,
+        transparent 30px,
+        transparent 60px
+    );
+    background-size: 100% 60px;
+    animation: moveLines 0.5s linear infinite;
+}
+
+@keyframes moveLines {
+    from {
+        background-position-y: 0;
+    }
+    to {
+        background-position-y: 60px;
+    }
+}
+.obstacles {
+    position: absolute;
+    top: 0;
+    left: 35%;
+    width: 30%;
+    height: 100vh;
+    pointer-events: none; /* obstacles don't block key presses */
+}
+
+.obstacle-car, .obstacle-fuel, .obstacle-truck {
+    position: absolute;
+    width: 60px;
+    height: 100px;
+    background: url('./images/car1.png') no-repeat center/contain;
+    animation: moveObstacle linear forwards;
+}
+
+@keyframes moveObstacle {
+    from { top: -120px; }
+    to { top: 110vh; }
+}
+
+.car-container{
+    position: relative;
+}

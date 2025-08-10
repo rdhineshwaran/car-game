@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link type="text/css" rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <div class="container">
+        <div id="left-wrapper">
+            <div>
+                <span id="time"></span>
+            </div>
+            <div>
+                <span id="points"></span>
+            </div>
+        </div>
+        <div class="game-container" id="gameContainer">
+            <div class="road-lines">
+                <div class="line line-one"></div>
+                <div class="line line-two"></div>
+                <div class="line line-three"></div>
+                <div class="line line-four"></div>
+            </div>
+            <div class="obstacles" id="obstacles"></div>
+            <div class="car-container" id="carContainer">
+                <img src="./images/car.png" width="60"/>
+            </div>
+        </div>
+        <div class="history">
+            Records
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="./script.js"></script>
+</body>
+</html>
